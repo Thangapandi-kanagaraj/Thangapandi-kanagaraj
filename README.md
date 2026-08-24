@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Thangapandi 👋
 
-<!--
-**Thangapandi-kanagaraj/Thangapandi-kanagaraj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**OutSystems Developer** | 8 years in software development, 4.5+ years specialized in OutSystems
 
-Here are some ideas to get you started:
+## 🧰 What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Build and maintain scalable OutSystems applications (O11 & ODC) for mid-to-large enterprise clients
+
+• SQL Server integration, production environment ownership, end-to-end delivery
+
+• Background in PHP/Laravel before specializing in low-code development
+
+## 📜 Certifications
+
+• OutSystems Associate Developer (O11) — Jun 2024
+
+• OutSystems Associate Developer (ODC) — Jun 2024
+
+## 🌱 Currently learning
+
+Cybersecurity fundamentals (starting with CompTIA Security+) to broaden my engineering skill set long-term.
+
+## 💼 Open to opportunities
+
+Based in Dubai, UAE — open to OutSystems Developer roles involving end-to-end ownership, SQL Server connectivity, and production support.
+
+📫 thangapandi275@gmail.com
+
+*Note: most of my client project work is under NDA and lives in private repositories.*
