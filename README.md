@@ -12,7 +12,7 @@
 
 ## 📜 Certifications
 
-• OutSystems Mobile Developer (O11) — Aug 2026
+• OutSystems Mobile Developer (ODC) — Aug 2026
 
 • OutSystems Mobile Developer (O11) — Aug 2026
 
