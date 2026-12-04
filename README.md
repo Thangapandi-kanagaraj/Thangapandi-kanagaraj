@@ -12,13 +12,14 @@
 
 ## 📜 Certifications
 
+• OutSystems Mobile Developer (O11) — Aug 2026
+• OutSystems Mobile Developer (O11) — Aug 2026
 • OutSystems Associate Developer (O11) — Jun 2024
-
 • OutSystems Associate Developer (ODC) — Jun 2024
 
 ## 🌱 Currently learning
 
-Cybersecurity fundamentals (starting with CompTIA Security+) to broaden my engineering skill set long-term.
+Claude and upskilling in OS technologies :)
 
 ## 💼 Open to opportunities
 
